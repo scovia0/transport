@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { font-family: 'Inter', sans-serif; background:#0a0a0a; color:#fff; }
+.card { @apply bg-charcoal border border-white/10 rounded-xl shadow-lg; }
+.btn { @apply px-4 py-2 rounded-lg font-medium transition; }
+.btn-gold { @apply bg-gold text-black hover:bg-yellow-400; }
+.btn-ghost { @apply border border-white/20 hover:bg-white/10; }
+.input { @apply w-full bg-graphite border border-white/10 rounded-lg px-3 py-2 text-white placeholder-white/40 focus:outline-none focus:border-gold; }
+.label { @apply text-sm text-white/70 mb-1 block; }
+.table-th { @apply text-left text-xs uppercase tracking-wider text-white/50 py-3 px-4 border-b border-white/10; }
+.table-td { @apply py-3 px-4 border-b border-white/5; }
